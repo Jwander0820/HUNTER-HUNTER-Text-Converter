@@ -11,10 +11,10 @@ export type ParsedInput = {
   invalid: string[];
 };
 
-const glyphSize = 160;
-const markSize = 30;
-const markHorizontal = { x: 130, y: 91 };
-const markVertical = { x: 0, y: 91 };
+export const glyphSize = 160;
+export const markSize = 30;
+export const markHorizontal = { x: 130, y: 91 };
+export const markVertical = { x: 0, y: 91 };
 const pathCache = new Map<string, Path2D>();
 export const MAX_INPUT_LENGTH = 2000;
 export const MAX_GLYPHS = 100;
