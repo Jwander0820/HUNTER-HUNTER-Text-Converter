@@ -220,3 +220,7 @@ output/
 
 # 獵人文字字圖骨架資料
 !font-src/*.json
+
+# 獵人文字字型產出
+!font/*.ttf
+!font/*.json

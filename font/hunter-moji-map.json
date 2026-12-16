@@ -1,0 +1,1612 @@
+{
+ "family": "Hunter Moji",
+ "unitsPerEm": 1600,
+ "advance": 1100,
+ "ascender": 1408,
+ "defaultCrop": 25,
+ "glyphLayers": {
+  "hx_ex_hzm": [
+   "0_ex_hzm.png"
+  ],
+  "hx_ex_lm": [
+   "0_ex_lm.png"
+  ],
+  "hx_ex_zm": [
+   "0_ex_zm.png"
+  ],
+  "hx_n": [
+   "0_n.png"
+  ],
+  "hx_wa": [
+   "0_wa.png"
+  ],
+  "hx_wo": [
+   "0_wo.png"
+  ],
+  "hx_dot": [
+   "10_dot.png"
+  ],
+  "hx_a": [
+   "1_a.png"
+  ],
+  "hx_e": [
+   "1_e.png"
+  ],
+  "hx_i": [
+   "1_i.png"
+  ],
+  "hx_o": [
+   "1_o.png"
+  ],
+  "hx_small_a": [
+   "1_small_a.png"
+  ],
+  "hx_small_e": [
+   "1_small_e.png"
+  ],
+  "hx_small_i": [
+   "1_small_i.png"
+  ],
+  "hx_small_o": [
+   "1_small_o.png"
+  ],
+  "hx_small_u": [
+   "1_small_u.png"
+  ],
+  "hx_u": [
+   "1_u.png"
+  ],
+  "hx_ka": [
+   "2_ka.png"
+  ],
+  "hx_ke": [
+   "2_ke.png"
+  ],
+  "hx_ki": [
+   "2_ki.png"
+  ],
+  "hx_ko": [
+   "2_ko.png"
+  ],
+  "hx_ku": [
+   "2_ku.png"
+  ],
+  "hx_sa": [
+   "3_sa.png"
+  ],
+  "hx_se": [
+   "3_se.png"
+  ],
+  "hx_shi": [
+   "3_shi.png"
+  ],
+  "hx_so": [
+   "3_so.png"
+  ],
+  "hx_su": [
+   "3_su.png"
+  ],
+  "hx_chi": [
+   "4_chi.png"
+  ],
+  "hx_small_tsu": [
+   "4_small_tsu.png"
+  ],
+  "hx_ta": [
+   "4_ta.png"
+  ],
+  "hx_te": [
+   "4_te.png"
+  ],
+  "hx_to": [
+   "4_to.png"
+  ],
+  "hx_tsu": [
+   "4_tsu.png"
+  ],
+  "hx_na": [
+   "5_na.png"
+  ],
+  "hx_ne": [
+   "5_ne.png"
+  ],
+  "hx_ni": [
+   "5_ni.png"
+  ],
+  "hx_no": [
+   "5_no.png"
+  ],
+  "hx_nu": [
+   "5_nu.png"
+  ],
+  "hx_fu": [
+   "6_fu.png"
+  ],
+  "hx_ha": [
+   "6_ha.png"
+  ],
+  "hx_he": [
+   "6_he.png"
+  ],
+  "hx_hi": [
+   "6_hi.png"
+  ],
+  "hx_ho": [
+   "6_ho.png"
+  ],
+  "hx_ma": [
+   "7_ma.png"
+  ],
+  "hx_me": [
+   "7_me.png"
+  ],
+  "hx_mi": [
+   "7_mi.png"
+  ],
+  "hx_mo": [
+   "7_mo.png"
+  ],
+  "hx_mu": [
+   "7_mu.png"
+  ],
+  "hx_small_ya": [
+   "8_small_ya.png"
+  ],
+  "hx_small_yo": [
+   "8_small_yo.png"
+  ],
+  "hx_small_yu": [
+   "8_small_yu.png"
+  ],
+  "hx_ya": [
+   "8_ya.png"
+  ],
+  "hx_yo": [
+   "8_yo.png"
+  ],
+  "hx_yu": [
+   "8_yu.png"
+  ],
+  "hx_ra": [
+   "9_ra.png"
+  ],
+  "hx_re": [
+   "9_re.png"
+  ],
+  "hx_ri": [
+   "9_ri.png"
+  ],
+  "hx_ro": [
+   "9_ro.png"
+  ],
+  "hx_ru": [
+   "9_ru.png"
+  ],
+  "hx_n.zm": [
+   "0_n.png",
+   "0_ex_zm.png"
+  ],
+  "hx_n.hzm": [
+   "0_n.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_wa.zm": [
+   "0_wa.png",
+   "0_ex_zm.png"
+  ],
+  "hx_wa.hzm": [
+   "0_wa.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_wo.zm": [
+   "0_wo.png",
+   "0_ex_zm.png"
+  ],
+  "hx_wo.hzm": [
+   "0_wo.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_a.zm": [
+   "1_a.png",
+   "0_ex_zm.png"
+  ],
+  "hx_a.hzm": [
+   "1_a.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_e.zm": [
+   "1_e.png",
+   "0_ex_zm.png"
+  ],
+  "hx_e.hzm": [
+   "1_e.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_i.zm": [
+   "1_i.png",
+   "0_ex_zm.png"
+  ],
+  "hx_i.hzm": [
+   "1_i.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_o.zm": [
+   "1_o.png",
+   "0_ex_zm.png"
+  ],
+  "hx_o.hzm": [
+   "1_o.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_small_a.zm": [
+   "1_small_a.png",
+   "0_ex_zm.png"
+  ],
+  "hx_small_a.hzm": [
+   "1_small_a.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_small_e.zm": [
+   "1_small_e.png",
+   "0_ex_zm.png"
+  ],
+  "hx_small_e.hzm": [
+   "1_small_e.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_small_i.zm": [
+   "1_small_i.png",
+   "0_ex_zm.png"
+  ],
+  "hx_small_i.hzm": [
+   "1_small_i.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_small_o.zm": [
+   "1_small_o.png",
+   "0_ex_zm.png"
+  ],
+  "hx_small_o.hzm": [
+   "1_small_o.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_small_u.zm": [
+   "1_small_u.png",
+   "0_ex_zm.png"
+  ],
+  "hx_small_u.hzm": [
+   "1_small_u.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_u.zm": [
+   "1_u.png",
+   "0_ex_zm.png"
+  ],
+  "hx_u.hzm": [
+   "1_u.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_ka.zm": [
+   "2_ka.png",
+   "0_ex_zm.png"
+  ],
+  "hx_ka.hzm": [
+   "2_ka.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_ke.zm": [
+   "2_ke.png",
+   "0_ex_zm.png"
+  ],
+  "hx_ke.hzm": [
+   "2_ke.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_ki.zm": [
+   "2_ki.png",
+   "0_ex_zm.png"
+  ],
+  "hx_ki.hzm": [
+   "2_ki.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_ko.zm": [
+   "2_ko.png",
+   "0_ex_zm.png"
+  ],
+  "hx_ko.hzm": [
+   "2_ko.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_ku.zm": [
+   "2_ku.png",
+   "0_ex_zm.png"
+  ],
+  "hx_ku.hzm": [
+   "2_ku.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_sa.zm": [
+   "3_sa.png",
+   "0_ex_zm.png"
+  ],
+  "hx_sa.hzm": [
+   "3_sa.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_se.zm": [
+   "3_se.png",
+   "0_ex_zm.png"
+  ],
+  "hx_se.hzm": [
+   "3_se.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_shi.zm": [
+   "3_shi.png",
+   "0_ex_zm.png"
+  ],
+  "hx_shi.hzm": [
+   "3_shi.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_so.zm": [
+   "3_so.png",
+   "0_ex_zm.png"
+  ],
+  "hx_so.hzm": [
+   "3_so.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_su.zm": [
+   "3_su.png",
+   "0_ex_zm.png"
+  ],
+  "hx_su.hzm": [
+   "3_su.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_chi.zm": [
+   "4_chi.png",
+   "0_ex_zm.png"
+  ],
+  "hx_chi.hzm": [
+   "4_chi.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_small_tsu.zm": [
+   "4_small_tsu.png",
+   "0_ex_zm.png"
+  ],
+  "hx_small_tsu.hzm": [
+   "4_small_tsu.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_ta.zm": [
+   "4_ta.png",
+   "0_ex_zm.png"
+  ],
+  "hx_ta.hzm": [
+   "4_ta.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_te.zm": [
+   "4_te.png",
+   "0_ex_zm.png"
+  ],
+  "hx_te.hzm": [
+   "4_te.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_to.zm": [
+   "4_to.png",
+   "0_ex_zm.png"
+  ],
+  "hx_to.hzm": [
+   "4_to.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_tsu.zm": [
+   "4_tsu.png",
+   "0_ex_zm.png"
+  ],
+  "hx_tsu.hzm": [
+   "4_tsu.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_na.zm": [
+   "5_na.png",
+   "0_ex_zm.png"
+  ],
+  "hx_na.hzm": [
+   "5_na.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_ne.zm": [
+   "5_ne.png",
+   "0_ex_zm.png"
+  ],
+  "hx_ne.hzm": [
+   "5_ne.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_ni.zm": [
+   "5_ni.png",
+   "0_ex_zm.png"
+  ],
+  "hx_ni.hzm": [
+   "5_ni.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_no.zm": [
+   "5_no.png",
+   "0_ex_zm.png"
+  ],
+  "hx_no.hzm": [
+   "5_no.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_nu.zm": [
+   "5_nu.png",
+   "0_ex_zm.png"
+  ],
+  "hx_nu.hzm": [
+   "5_nu.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_fu.zm": [
+   "6_fu.png",
+   "0_ex_zm.png"
+  ],
+  "hx_fu.hzm": [
+   "6_fu.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_ha.zm": [
+   "6_ha.png",
+   "0_ex_zm.png"
+  ],
+  "hx_ha.hzm": [
+   "6_ha.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_he.zm": [
+   "6_he.png",
+   "0_ex_zm.png"
+  ],
+  "hx_he.hzm": [
+   "6_he.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_hi.zm": [
+   "6_hi.png",
+   "0_ex_zm.png"
+  ],
+  "hx_hi.hzm": [
+   "6_hi.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_ho.zm": [
+   "6_ho.png",
+   "0_ex_zm.png"
+  ],
+  "hx_ho.hzm": [
+   "6_ho.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_ma.zm": [
+   "7_ma.png",
+   "0_ex_zm.png"
+  ],
+  "hx_ma.hzm": [
+   "7_ma.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_me.zm": [
+   "7_me.png",
+   "0_ex_zm.png"
+  ],
+  "hx_me.hzm": [
+   "7_me.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_mi.zm": [
+   "7_mi.png",
+   "0_ex_zm.png"
+  ],
+  "hx_mi.hzm": [
+   "7_mi.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_mo.zm": [
+   "7_mo.png",
+   "0_ex_zm.png"
+  ],
+  "hx_mo.hzm": [
+   "7_mo.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_mu.zm": [
+   "7_mu.png",
+   "0_ex_zm.png"
+  ],
+  "hx_mu.hzm": [
+   "7_mu.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_small_ya.zm": [
+   "8_small_ya.png",
+   "0_ex_zm.png"
+  ],
+  "hx_small_ya.hzm": [
+   "8_small_ya.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_small_yo.zm": [
+   "8_small_yo.png",
+   "0_ex_zm.png"
+  ],
+  "hx_small_yo.hzm": [
+   "8_small_yo.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_small_yu.zm": [
+   "8_small_yu.png",
+   "0_ex_zm.png"
+  ],
+  "hx_small_yu.hzm": [
+   "8_small_yu.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_ya.zm": [
+   "8_ya.png",
+   "0_ex_zm.png"
+  ],
+  "hx_ya.hzm": [
+   "8_ya.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_yo.zm": [
+   "8_yo.png",
+   "0_ex_zm.png"
+  ],
+  "hx_yo.hzm": [
+   "8_yo.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_yu.zm": [
+   "8_yu.png",
+   "0_ex_zm.png"
+  ],
+  "hx_yu.hzm": [
+   "8_yu.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_ra.zm": [
+   "9_ra.png",
+   "0_ex_zm.png"
+  ],
+  "hx_ra.hzm": [
+   "9_ra.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_re.zm": [
+   "9_re.png",
+   "0_ex_zm.png"
+  ],
+  "hx_re.hzm": [
+   "9_re.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_ri.zm": [
+   "9_ri.png",
+   "0_ex_zm.png"
+  ],
+  "hx_ri.hzm": [
+   "9_ri.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_ro.zm": [
+   "9_ro.png",
+   "0_ex_zm.png"
+  ],
+  "hx_ro.hzm": [
+   "9_ro.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_ru.zm": [
+   "9_ru.png",
+   "0_ex_zm.png"
+  ],
+  "hx_ru.hzm": [
+   "9_ru.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_n.zm.vert": [
+   "0_n.png",
+   "0_ex_zm.png"
+  ],
+  "hx_n.hzm.vert": [
+   "0_n.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_wa.zm.vert": [
+   "0_wa.png",
+   "0_ex_zm.png"
+  ],
+  "hx_wa.hzm.vert": [
+   "0_wa.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_wo.zm.vert": [
+   "0_wo.png",
+   "0_ex_zm.png"
+  ],
+  "hx_wo.hzm.vert": [
+   "0_wo.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_a.zm.vert": [
+   "1_a.png",
+   "0_ex_zm.png"
+  ],
+  "hx_a.hzm.vert": [
+   "1_a.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_e.zm.vert": [
+   "1_e.png",
+   "0_ex_zm.png"
+  ],
+  "hx_e.hzm.vert": [
+   "1_e.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_i.zm.vert": [
+   "1_i.png",
+   "0_ex_zm.png"
+  ],
+  "hx_i.hzm.vert": [
+   "1_i.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_o.zm.vert": [
+   "1_o.png",
+   "0_ex_zm.png"
+  ],
+  "hx_o.hzm.vert": [
+   "1_o.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_small_a.zm.vert": [
+   "1_small_a.png",
+   "0_ex_zm.png"
+  ],
+  "hx_small_a.hzm.vert": [
+   "1_small_a.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_small_e.zm.vert": [
+   "1_small_e.png",
+   "0_ex_zm.png"
+  ],
+  "hx_small_e.hzm.vert": [
+   "1_small_e.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_small_i.zm.vert": [
+   "1_small_i.png",
+   "0_ex_zm.png"
+  ],
+  "hx_small_i.hzm.vert": [
+   "1_small_i.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_small_o.zm.vert": [
+   "1_small_o.png",
+   "0_ex_zm.png"
+  ],
+  "hx_small_o.hzm.vert": [
+   "1_small_o.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_small_u.zm.vert": [
+   "1_small_u.png",
+   "0_ex_zm.png"
+  ],
+  "hx_small_u.hzm.vert": [
+   "1_small_u.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_u.zm.vert": [
+   "1_u.png",
+   "0_ex_zm.png"
+  ],
+  "hx_u.hzm.vert": [
+   "1_u.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_ka.zm.vert": [
+   "2_ka.png",
+   "0_ex_zm.png"
+  ],
+  "hx_ka.hzm.vert": [
+   "2_ka.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_ke.zm.vert": [
+   "2_ke.png",
+   "0_ex_zm.png"
+  ],
+  "hx_ke.hzm.vert": [
+   "2_ke.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_ki.zm.vert": [
+   "2_ki.png",
+   "0_ex_zm.png"
+  ],
+  "hx_ki.hzm.vert": [
+   "2_ki.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_ko.zm.vert": [
+   "2_ko.png",
+   "0_ex_zm.png"
+  ],
+  "hx_ko.hzm.vert": [
+   "2_ko.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_ku.zm.vert": [
+   "2_ku.png",
+   "0_ex_zm.png"
+  ],
+  "hx_ku.hzm.vert": [
+   "2_ku.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_sa.zm.vert": [
+   "3_sa.png",
+   "0_ex_zm.png"
+  ],
+  "hx_sa.hzm.vert": [
+   "3_sa.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_se.zm.vert": [
+   "3_se.png",
+   "0_ex_zm.png"
+  ],
+  "hx_se.hzm.vert": [
+   "3_se.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_shi.zm.vert": [
+   "3_shi.png",
+   "0_ex_zm.png"
+  ],
+  "hx_shi.hzm.vert": [
+   "3_shi.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_so.zm.vert": [
+   "3_so.png",
+   "0_ex_zm.png"
+  ],
+  "hx_so.hzm.vert": [
+   "3_so.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_su.zm.vert": [
+   "3_su.png",
+   "0_ex_zm.png"
+  ],
+  "hx_su.hzm.vert": [
+   "3_su.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_chi.zm.vert": [
+   "4_chi.png",
+   "0_ex_zm.png"
+  ],
+  "hx_chi.hzm.vert": [
+   "4_chi.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_small_tsu.zm.vert": [
+   "4_small_tsu.png",
+   "0_ex_zm.png"
+  ],
+  "hx_small_tsu.hzm.vert": [
+   "4_small_tsu.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_ta.zm.vert": [
+   "4_ta.png",
+   "0_ex_zm.png"
+  ],
+  "hx_ta.hzm.vert": [
+   "4_ta.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_te.zm.vert": [
+   "4_te.png",
+   "0_ex_zm.png"
+  ],
+  "hx_te.hzm.vert": [
+   "4_te.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_to.zm.vert": [
+   "4_to.png",
+   "0_ex_zm.png"
+  ],
+  "hx_to.hzm.vert": [
+   "4_to.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_tsu.zm.vert": [
+   "4_tsu.png",
+   "0_ex_zm.png"
+  ],
+  "hx_tsu.hzm.vert": [
+   "4_tsu.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_na.zm.vert": [
+   "5_na.png",
+   "0_ex_zm.png"
+  ],
+  "hx_na.hzm.vert": [
+   "5_na.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_ne.zm.vert": [
+   "5_ne.png",
+   "0_ex_zm.png"
+  ],
+  "hx_ne.hzm.vert": [
+   "5_ne.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_ni.zm.vert": [
+   "5_ni.png",
+   "0_ex_zm.png"
+  ],
+  "hx_ni.hzm.vert": [
+   "5_ni.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_no.zm.vert": [
+   "5_no.png",
+   "0_ex_zm.png"
+  ],
+  "hx_no.hzm.vert": [
+   "5_no.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_nu.zm.vert": [
+   "5_nu.png",
+   "0_ex_zm.png"
+  ],
+  "hx_nu.hzm.vert": [
+   "5_nu.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_fu.zm.vert": [
+   "6_fu.png",
+   "0_ex_zm.png"
+  ],
+  "hx_fu.hzm.vert": [
+   "6_fu.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_ha.zm.vert": [
+   "6_ha.png",
+   "0_ex_zm.png"
+  ],
+  "hx_ha.hzm.vert": [
+   "6_ha.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_he.zm.vert": [
+   "6_he.png",
+   "0_ex_zm.png"
+  ],
+  "hx_he.hzm.vert": [
+   "6_he.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_hi.zm.vert": [
+   "6_hi.png",
+   "0_ex_zm.png"
+  ],
+  "hx_hi.hzm.vert": [
+   "6_hi.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_ho.zm.vert": [
+   "6_ho.png",
+   "0_ex_zm.png"
+  ],
+  "hx_ho.hzm.vert": [
+   "6_ho.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_ma.zm.vert": [
+   "7_ma.png",
+   "0_ex_zm.png"
+  ],
+  "hx_ma.hzm.vert": [
+   "7_ma.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_me.zm.vert": [
+   "7_me.png",
+   "0_ex_zm.png"
+  ],
+  "hx_me.hzm.vert": [
+   "7_me.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_mi.zm.vert": [
+   "7_mi.png",
+   "0_ex_zm.png"
+  ],
+  "hx_mi.hzm.vert": [
+   "7_mi.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_mo.zm.vert": [
+   "7_mo.png",
+   "0_ex_zm.png"
+  ],
+  "hx_mo.hzm.vert": [
+   "7_mo.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_mu.zm.vert": [
+   "7_mu.png",
+   "0_ex_zm.png"
+  ],
+  "hx_mu.hzm.vert": [
+   "7_mu.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_small_ya.zm.vert": [
+   "8_small_ya.png",
+   "0_ex_zm.png"
+  ],
+  "hx_small_ya.hzm.vert": [
+   "8_small_ya.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_small_yo.zm.vert": [
+   "8_small_yo.png",
+   "0_ex_zm.png"
+  ],
+  "hx_small_yo.hzm.vert": [
+   "8_small_yo.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_small_yu.zm.vert": [
+   "8_small_yu.png",
+   "0_ex_zm.png"
+  ],
+  "hx_small_yu.hzm.vert": [
+   "8_small_yu.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_ya.zm.vert": [
+   "8_ya.png",
+   "0_ex_zm.png"
+  ],
+  "hx_ya.hzm.vert": [
+   "8_ya.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_yo.zm.vert": [
+   "8_yo.png",
+   "0_ex_zm.png"
+  ],
+  "hx_yo.hzm.vert": [
+   "8_yo.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_yu.zm.vert": [
+   "8_yu.png",
+   "0_ex_zm.png"
+  ],
+  "hx_yu.hzm.vert": [
+   "8_yu.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_ra.zm.vert": [
+   "9_ra.png",
+   "0_ex_zm.png"
+  ],
+  "hx_ra.hzm.vert": [
+   "9_ra.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_re.zm.vert": [
+   "9_re.png",
+   "0_ex_zm.png"
+  ],
+  "hx_re.hzm.vert": [
+   "9_re.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_ri.zm.vert": [
+   "9_ri.png",
+   "0_ex_zm.png"
+  ],
+  "hx_ri.hzm.vert": [
+   "9_ri.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_ro.zm.vert": [
+   "9_ro.png",
+   "0_ex_zm.png"
+  ],
+  "hx_ro.hzm.vert": [
+   "9_ro.png",
+   "0_ex_hzm.png"
+  ],
+  "hx_ru.zm.vert": [
+   "9_ru.png",
+   "0_ex_zm.png"
+  ],
+  "hx_ru.hzm.vert": [
+   "9_ru.png",
+   "0_ex_hzm.png"
+  ]
+ },
+ "extraRomaji": {
+  "vu": [
+   [
+    "1_u.png",
+    "0_ex_zm.png"
+   ]
+  ],
+  "kya": [
+   [
+    "2_ki.png"
+   ],
+   [
+    "8_small_ya.png"
+   ]
+  ],
+  "kyu": [
+   [
+    "2_ki.png"
+   ],
+   [
+    "8_small_yu.png"
+   ]
+  ],
+  "kyo": [
+   [
+    "2_ki.png"
+   ],
+   [
+    "8_small_yo.png"
+   ]
+  ],
+  "gya": [
+   [
+    "2_ki.png",
+    "0_ex_zm.png"
+   ],
+   [
+    "8_small_ya.png"
+   ]
+  ],
+  "gyu": [
+   [
+    "2_ki.png",
+    "0_ex_zm.png"
+   ],
+   [
+    "8_small_yu.png"
+   ]
+  ],
+  "gyo": [
+   [
+    "2_ki.png",
+    "0_ex_zm.png"
+   ],
+   [
+    "8_small_yo.png"
+   ]
+  ],
+  "sha": [
+   [
+    "3_shi.png"
+   ],
+   [
+    "8_small_ya.png"
+   ]
+  ],
+  "shu": [
+   [
+    "3_shi.png"
+   ],
+   [
+    "8_small_yu.png"
+   ]
+  ],
+  "sho": [
+   [
+    "3_shi.png"
+   ],
+   [
+    "8_small_yo.png"
+   ]
+  ],
+  "sya": [
+   [
+    "3_shi.png"
+   ],
+   [
+    "8_small_ya.png"
+   ]
+  ],
+  "syu": [
+   [
+    "3_shi.png"
+   ],
+   [
+    "8_small_yu.png"
+   ]
+  ],
+  "syo": [
+   [
+    "3_shi.png"
+   ],
+   [
+    "8_small_yo.png"
+   ]
+  ],
+  "ja": [
+   [
+    "3_shi.png",
+    "0_ex_zm.png"
+   ],
+   [
+    "8_small_ya.png"
+   ]
+  ],
+  "ju": [
+   [
+    "3_shi.png",
+    "0_ex_zm.png"
+   ],
+   [
+    "8_small_yu.png"
+   ]
+  ],
+  "jo": [
+   [
+    "3_shi.png",
+    "0_ex_zm.png"
+   ],
+   [
+    "8_small_yo.png"
+   ]
+  ],
+  "jya": [
+   [
+    "3_shi.png",
+    "0_ex_zm.png"
+   ],
+   [
+    "8_small_ya.png"
+   ]
+  ],
+  "jyu": [
+   [
+    "3_shi.png",
+    "0_ex_zm.png"
+   ],
+   [
+    "8_small_yu.png"
+   ]
+  ],
+  "jyo": [
+   [
+    "3_shi.png",
+    "0_ex_zm.png"
+   ],
+   [
+    "8_small_yo.png"
+   ]
+  ],
+  "zya": [
+   [
+    "3_shi.png",
+    "0_ex_zm.png"
+   ],
+   [
+    "8_small_ya.png"
+   ]
+  ],
+  "zyu": [
+   [
+    "3_shi.png",
+    "0_ex_zm.png"
+   ],
+   [
+    "8_small_yu.png"
+   ]
+  ],
+  "zyo": [
+   [
+    "3_shi.png",
+    "0_ex_zm.png"
+   ],
+   [
+    "8_small_yo.png"
+   ]
+  ],
+  "cha": [
+   [
+    "4_chi.png"
+   ],
+   [
+    "8_small_ya.png"
+   ]
+  ],
+  "chu": [
+   [
+    "4_chi.png"
+   ],
+   [
+    "8_small_yu.png"
+   ]
+  ],
+  "cho": [
+   [
+    "4_chi.png"
+   ],
+   [
+    "8_small_yo.png"
+   ]
+  ],
+  "tya": [
+   [
+    "4_chi.png"
+   ],
+   [
+    "8_small_ya.png"
+   ]
+  ],
+  "tyu": [
+   [
+    "4_chi.png"
+   ],
+   [
+    "8_small_yu.png"
+   ]
+  ],
+  "tyo": [
+   [
+    "4_chi.png"
+   ],
+   [
+    "8_small_yo.png"
+   ]
+  ],
+  "cya": [
+   [
+    "4_chi.png"
+   ],
+   [
+    "8_small_ya.png"
+   ]
+  ],
+  "cyu": [
+   [
+    "4_chi.png"
+   ],
+   [
+    "8_small_yu.png"
+   ]
+  ],
+  "cyo": [
+   [
+    "4_chi.png"
+   ],
+   [
+    "8_small_yo.png"
+   ]
+  ],
+  "dya": [
+   [
+    "4_chi.png",
+    "0_ex_zm.png"
+   ],
+   [
+    "8_small_ya.png"
+   ]
+  ],
+  "dyu": [
+   [
+    "4_chi.png",
+    "0_ex_zm.png"
+   ],
+   [
+    "8_small_yu.png"
+   ]
+  ],
+  "dyo": [
+   [
+    "4_chi.png",
+    "0_ex_zm.png"
+   ],
+   [
+    "8_small_yo.png"
+   ]
+  ],
+  "hya": [
+   [
+    "6_hi.png"
+   ],
+   [
+    "8_small_ya.png"
+   ]
+  ],
+  "hyu": [
+   [
+    "6_hi.png"
+   ],
+   [
+    "8_small_yu.png"
+   ]
+  ],
+  "hyo": [
+   [
+    "6_hi.png"
+   ],
+   [
+    "8_small_yo.png"
+   ]
+  ],
+  "bya": [
+   [
+    "6_hi.png",
+    "0_ex_zm.png"
+   ],
+   [
+    "8_small_ya.png"
+   ]
+  ],
+  "byu": [
+   [
+    "6_hi.png",
+    "0_ex_zm.png"
+   ],
+   [
+    "8_small_yu.png"
+   ]
+  ],
+  "byo": [
+   [
+    "6_hi.png",
+    "0_ex_zm.png"
+   ],
+   [
+    "8_small_yo.png"
+   ]
+  ],
+  "pya": [
+   [
+    "6_hi.png",
+    "0_ex_hzm.png"
+   ],
+   [
+    "8_small_ya.png"
+   ]
+  ],
+  "pyu": [
+   [
+    "6_hi.png",
+    "0_ex_hzm.png"
+   ],
+   [
+    "8_small_yu.png"
+   ]
+  ],
+  "pyo": [
+   [
+    "6_hi.png",
+    "0_ex_hzm.png"
+   ],
+   [
+    "8_small_yo.png"
+   ]
+  ],
+  "mya": [
+   [
+    "7_mi.png"
+   ],
+   [
+    "8_small_ya.png"
+   ]
+  ],
+  "myu": [
+   [
+    "7_mi.png"
+   ],
+   [
+    "8_small_yu.png"
+   ]
+  ],
+  "myo": [
+   [
+    "7_mi.png"
+   ],
+   [
+    "8_small_yo.png"
+   ]
+  ],
+  "rya": [
+   [
+    "9_ri.png"
+   ],
+   [
+    "8_small_ya.png"
+   ]
+  ],
+  "ryu": [
+   [
+    "9_ri.png"
+   ],
+   [
+    "8_small_yu.png"
+   ]
+  ],
+  "ryo": [
+   [
+    "9_ri.png"
+   ],
+   [
+    "8_small_yo.png"
+   ]
+  ],
+  "she": [
+   [
+    "3_shi.png"
+   ],
+   [
+    "1_small_e.png"
+   ]
+  ],
+  "je": [
+   [
+    "3_shi.png",
+    "0_ex_zm.png"
+   ],
+   [
+    "1_small_e.png"
+   ]
+  ],
+  "che": [
+   [
+    "4_chi.png"
+   ],
+   [
+    "1_small_e.png"
+   ]
+  ],
+  "fa": [
+   [
+    "6_fu.png"
+   ],
+   [
+    "1_small_a.png"
+   ]
+  ],
+  "fi": [
+   [
+    "6_fu.png"
+   ],
+   [
+    "1_small_i.png"
+   ]
+  ],
+  "fe": [
+   [
+    "6_fu.png"
+   ],
+   [
+    "1_small_e.png"
+   ]
+  ],
+  "fo": [
+   [
+    "6_fu.png"
+   ],
+   [
+    "1_small_o.png"
+   ]
+  ],
+  "tsa": [
+   [
+    "4_tsu.png"
+   ],
+   [
+    "1_small_a.png"
+   ]
+  ],
+  "tse": [
+   [
+    "4_tsu.png"
+   ],
+   [
+    "1_small_e.png"
+   ]
+  ],
+  "tso": [
+   [
+    "4_tsu.png"
+   ],
+   [
+    "1_small_o.png"
+   ]
+  ],
+  "wi": [
+   [
+    "1_u.png"
+   ],
+   [
+    "1_small_i.png"
+   ]
+  ],
+  "we": [
+   [
+    "1_u.png"
+   ],
+   [
+    "1_small_e.png"
+   ]
+  ],
+  "va": [
+   [
+    "1_u.png",
+    "0_ex_zm.png"
+   ],
+   [
+    "1_small_a.png"
+   ]
+  ],
+  "vi": [
+   [
+    "1_u.png",
+    "0_ex_zm.png"
+   ],
+   [
+    "1_small_i.png"
+   ]
+  ],
+  "ve": [
+   [
+    "1_u.png",
+    "0_ex_zm.png"
+   ],
+   [
+    "1_small_e.png"
+   ]
+  ],
+  "vo": [
+   [
+    "1_u.png",
+    "0_ex_zm.png"
+   ],
+   [
+    "1_small_o.png"
+   ]
+  ]
+ }
+}
