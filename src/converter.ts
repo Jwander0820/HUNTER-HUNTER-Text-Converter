@@ -1,4 +1,4 @@
-import { glyphMap, romajiTokens } from "./glyphs.ts";
+import { glyphMap, romajiTokens, yoonMap } from "./glyphs.ts";
 import type { GlyphLayer } from "./glyphs.ts";
 import { glyphVectors } from "./glyphVectors.ts";
 import type { GlyphVector } from "./glyphVectors.ts";
@@ -20,6 +20,13 @@ export const MAX_INPUT_LENGTH = 2000;
 export const MAX_GLYPHS = 100;
 // A conservative per-axis limit also accommodates iOS canvas limits.
 export const MAX_CANVAS_SIDE = 4096;
+/** Upper bound of the spacing slider: how far neighbouring glyphs may overlap. */
+export const MAX_SPACING_OVERLAP = 48;
+
+// Yōon spellings (kya, sha, ja…) join the plain tokens for longest-match parsing.
+const romajiParseTokens = [...romajiTokens, ...Object.keys(yoonMap)].sort(
+  (a, b) => b.length - a.length || a.localeCompare(b),
+);
 
 export function parseInput(value: string): ParsedInput {
   if (value.length > MAX_INPUT_LENGTH) {
@@ -72,17 +79,34 @@ export function getCanvasLayout(length: number, direction: Direction, crop: numb
   if (!Number.isFinite(crop) || !Number.isFinite(deviceScale)) {
     throw new Error("無法使用目前的圖片尺寸設定。");
   }
-  const spacingOverlap = Math.max(0, Math.min(48, crop));
+  const spacingOverlap = Math.max(0, Math.min(MAX_SPACING_OVERLAP, crop));
   const step = glyphSize - spacingOverlap * 2;
-  const axisLength = length > 0 ? glyphSize + step * (length - 1) : glyphSize;
+  const axisLength = axisLengthFor(length, spacingOverlap);
   if (axisLength > MAX_CANVAS_SIDE) {
-    throw new Error("圖片過長，請縮短文字或增加字距重疊。");
+    throw new Error(overflowMessage(length, spacingOverlap));
   }
   const width = direction === "horizontal" ? axisLength : glyphSize;
   const height = direction === "horizontal" ? glyphSize : axisLength;
   // Keep at least the normal resolution; only reduce extra high-DPI scaling.
   const scale = Math.min(Math.max(1, Math.min(2, deviceScale)), MAX_CANVAS_SIDE / axisLength);
   return { width, height, step, scale };
+}
+
+function axisLengthFor(length: number, spacingOverlap: number): number {
+  return length > 0 ? glyphSize + (glyphSize - spacingOverlap * 2) * (length - 1) : glyphSize;
+}
+
+/** Only suggests tighter spacing when that would actually make the text fit. */
+function overflowMessage(length: number, spacingOverlap: number): string {
+  for (let overlap = Math.ceil(spacingOverlap) + 1; overlap <= MAX_SPACING_OVERLAP; overlap += 1) {
+    if (axisLengthFor(length, overlap) <= MAX_CANVAS_SIDE) {
+      return `圖片過長，請縮短文字，或把字距調到 ${overlap} 以上。`;
+    }
+  }
+  let fitsAtMax = 1;
+  while (axisLengthFor(fitsAtMax + 1, MAX_SPACING_OVERLAP) <= MAX_CANVAS_SIDE) fitsAtMax += 1;
+  const reason = spacingOverlap >= MAX_SPACING_OVERLAP ? "字距已是最緊密的 48" : "字距調到最緊密的 48 也放不下";
+  return `圖片過長，${reason}，請縮短到 ${fitsAtMax} 個字圖以內。`;
 }
 
 export function renderGlyphs(
@@ -133,15 +157,18 @@ function parseRomajiChunk(
   let cursor = 0;
 
   while (cursor < chunk.length) {
-    const matched = romajiTokens.find((token) => chunk.startsWith(token, cursor));
+    const matched = romajiParseTokens.find((token) => chunk.startsWith(token, cursor));
     if (!matched) {
       invalid.push(chunk[cursor]);
       cursor += 1;
       continue;
     }
 
-    layers.push(glyphMap[matched]);
-    labels.push(matched);
+    // A yōon such as kya becomes two glyphs (ki + small ya), labelled as their own spellings.
+    for (const part of yoonMap[matched] ?? [matched]) {
+      layers.push(glyphMap[part]);
+      labels.push(part);
+    }
     cursor += matched.length;
   }
 }

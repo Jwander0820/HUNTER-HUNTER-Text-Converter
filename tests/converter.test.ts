@@ -1,7 +1,16 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { downloadCanvas, getCanvasLayout, MAX_CANVAS_SIDE, MAX_GLYPHS, MAX_INPUT_LENGTH, parseInput } from "../src/converter.ts";
-import { glyphMap } from "../src/glyphs.ts";
+import { readFileSync } from "node:fs";
+import {
+  downloadCanvas,
+  getCanvasLayout,
+  MAX_CANVAS_SIDE,
+  MAX_GLYPHS,
+  MAX_INPUT_LENGTH,
+  MAX_SPACING_OVERLAP,
+  parseInput,
+} from "../src/converter.ts";
+import { glyphMap, yoonMap } from "../src/glyphs.ts";
 import { glyphVectors } from "../src/glyphVectors.ts";
 
 test("documented examples and aliases remain supported", () => {
@@ -41,8 +50,8 @@ test("mixed scripts and ignored punctuation preserve valid syllables", () => {
 });
 
 test("unsupported roman letters are reported while later valid syllables survive", () => {
-  assert.deepEqual(parseInput("kya").invalid, ["k"]);
-  assert.deepEqual(parseInput("kya").labels, ["ya"]);
+  assert.deepEqual(parseInput("kyi").invalid, ["k", "y"]);
+  assert.deepEqual(parseInput("kyi").labels, ["i"]);
   assert.deepEqual(parseInput("kaXYZ").labels, ["ka"]);
   assert.deepEqual(parseInput("kaXYZ").invalid, ["x", "y", "z"]);
   assert.deepEqual(parseInput("kaqki").labels, ["ka", "ki"]);
@@ -85,3 +94,80 @@ test("failed PNG encoding never starts a fake download", () => {
   const canvas = { toDataURL: () => "data:," } as HTMLCanvasElement;
   assert.throws(() => downloadCanvas(canvas), /PNG 產生失敗/);
 });
+
+test("yōon romaji produce the same glyphs as the kana", () => {
+  const pairs: Record<string, string> = {
+    "kya kyu kyo": "きゃ きゅ きょ",
+    "gya sha sya ja jya zyo": "ぎゃ しゃ しゃ じゃ じゃ じょ",
+    "cha tyu cyo dya": "ちゃ ちゅ ちょ ぢゃ",
+    "hya bya pyu myo ryu": "ひゃ びゃ ぴゅ みょ りゅ",
+    kyaku: "きゃく",
+    shashin: "しゃしん",
+    JOUZU: "じょうず",
+    tokyo: "ときょ",
+  };
+  for (const [romaji, kana] of Object.entries(pairs)) {
+    const result = parseInput(romaji);
+    assert.deepEqual(result.invalid, [], romaji);
+    assert.deepEqual(result.layers, parseInput(kana).layers, romaji);
+  }
+  assert.deepEqual(parseInput("kya").labels, ["ki", "lya"]);
+});
+
+test("yōon spellings match the HunterMoji font ligatures", () => {
+  const font = JSON.parse(readFileSync(new URL("../font/hunter-moji-map.json", import.meta.url), "utf8")) as {
+    extraRomaji: Record<string, string[][]>;
+  };
+  const fontYoon = Object.keys(font.extraRomaji).filter((token) => /y[auo]$|^(sh|ch|j)[auo]$/.test(token));
+  assert.deepEqual(Object.keys(yoonMap).sort(), fontYoon.sort());
+  for (const [token, parts] of Object.entries(yoonMap)) {
+    assert.deepEqual(parseInput(token).layers, font.extraRomaji[token], token);
+    assert.deepEqual(parts.map((part) => glyphMap[part]), font.extraRomaji[token], token);
+  }
+});
+
+test("yōon support leaves existing spellings unchanged", () => {
+  for (const key of Object.keys(glyphMap)) assert.equal(yoonMap[key], undefined, key);
+  assert.deepEqual(parseInput("nya").labels, ["n", "ya"]);
+  assert.deepEqual(parseInput("shi chi ji tsu").labels, ["shi", "chi", "ji", "tsu"]);
+  assert.deepEqual(parseInput("lya xyo").labels, ["lya", "xyo"]);
+});
+
+test("overflow hint only suggests tighter spacing when it would fit", () => {
+  for (const direction of ["horizontal", "vertical"] as const) {
+    for (let crop = 0; crop <= MAX_SPACING_OVERLAP; crop += 1) {
+      for (let length = 2; length <= MAX_GLYPHS; length += 1) {
+        let message = "";
+        try {
+          getCanvasLayout(length, direction, crop);
+          continue;
+        } catch (error) {
+          message = (error as Error).message;
+        }
+        const suggested = message.match(/字距調到 (\d+) 以上/);
+        if (suggested) {
+          const value = Number(suggested[1]);
+          assert.ok(value > crop && value <= MAX_SPACING_OVERLAP, message);
+          assert.doesNotThrow(() => getCanvasLayout(length, direction, value), message);
+          assert.throws(() => getCanvasLayout(length, direction, value - 1), /圖片過長/, message);
+        } else {
+          assert.doesNotThrow(() => getCanvasLayout(62, direction, MAX_SPACING_OVERLAP));
+          assert.throws(() => getCanvasLayout(length, direction, MAX_SPACING_OVERLAP), /圖片過長/, message);
+          assert.match(message, /請縮短到 62 個字圖以內/);
+        }
+      }
+    }
+  }
+  assert.equal(getMessage(37, 25), "圖片過長，請縮短文字，或把字距調到 26 以上。");
+  assert.equal(getMessage(63, 48), "圖片過長，字距已是最緊密的 48，請縮短到 62 個字圖以內。");
+  assert.equal(getMessage(70, 25), "圖片過長，字距調到最緊密的 48 也放不下，請縮短到 62 個字圖以內。");
+});
+
+function getMessage(length: number, crop: number): string {
+  try {
+    getCanvasLayout(length, "horizontal", crop);
+  } catch (error) {
+    return (error as Error).message;
+  }
+  return "";
+}

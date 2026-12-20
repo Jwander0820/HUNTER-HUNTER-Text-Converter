@@ -130,6 +130,42 @@ export const romajiTokens = Object.keys(glyphMap)
   .filter((key) => /^[a-z.~*-]+$/i.test(key))
   .sort((a, b) => b.length - a.length || a.localeCompare(b));
 
+/**
+ * Yōon (拗音) romaji such as kya, sha or ja, mapped to the two plain spellings
+ * they are drawn with (ki + lya). Matches the HunterMoji font's ligatures;
+ * like the font, nya is left out so it keeps meaning ん + や.
+ * Kept out of glyphMap because each one produces two glyphs.
+ */
+export const yoonMap: Readonly<Record<string, readonly [string, string]>> = buildYoonMap();
+
+function buildYoonMap(): Record<string, readonly [string, string]> {
+  const map: Record<string, readonly [string, string]> = Object.create(null);
+  const heads: Record<string, string> = {
+    ky: "ki",
+    gy: "gi",
+    sh: "shi",
+    sy: "shi",
+    j: "ji",
+    jy: "ji",
+    zy: "ji",
+    ch: "chi",
+    ty: "chi",
+    cy: "chi",
+    dy: "di",
+    hy: "hi",
+    by: "bi",
+    py: "pi",
+    my: "mi",
+    ry: "ri",
+  };
+  for (const [head, base] of Object.entries(heads)) {
+    for (const vowel of ["a", "u", "o"]) {
+      map[head + vowel] = [base, `ly${vowel}`];
+    }
+  }
+  return map;
+}
+
 function buildGlyphMap(): Record<string, GlyphLayer> {
   const map: Record<string, GlyphLayer> = Object.create(null);
 
